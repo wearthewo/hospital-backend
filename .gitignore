@@ -1,0 +1,108 @@
+# ===============================
+# IntelliJ IDEA
+# ===============================
+.idea/
+*.iml
+*.iws
+out/
+
+# ===============================
+# Maven / Gradle
+# ===============================
+target/
+bin/
+*.class
+*.log
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# ===============================
+# Spring Boot / Kotlin / Java
+# ===============================
+/logs/
+/*.log
+*.tmp
+*.bak
+*.swp
+*.DS_Store
+
+# ===============================
+# Environment / Config
+# ===============================
+/.env
+*.env
+application.properties
+application.yml
+application-*.properties
+application-*.yml
+!.env.example
+!.application-example.properties
+jwt-secret.key
+
+# ===============================
+# Docker
+# ===============================
+**/docker-compose.override.yml
+**/.docker/
+*.docker
+
+# ===============================
+# MySQL
+# ===============================
+*.sql
+*.dump
+/mysql-data/
+/mysql/
+
+# ===============================
+# MongoDB
+# ===============================
+/dump/
+/mongo-data/
+
+# ===============================
+# Kafka
+# ===============================
+*.kafka
+*.offsets
+*.checkpoint
+
+# ===============================
+# Logs and temp files
+# ===============================
+*.log
+*.tmp
+*.temp
+*.bak
+
+# ===============================
+# OS generated
+# ===============================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+
+
+# ===============================
+# Security / Certificates
+# ===============================
+*.jks
+*.p12
+*.pem
+*.key
+*.crt
+
+
+
+# ===============================
+# Test / coverage
+# ===============================
+/coverage/
+*.class
+*.out
+/test-output/
