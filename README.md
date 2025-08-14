@@ -1,1 +1,1 @@
-Backend for hospitals with springboot and java. We use docker container for building and running the app and we make docker containers for mysql, mongodb and kafka. Also, we use Stripe for payments and jwt authentication.
+Backend for hospitals with springboot and java. We use docker container for building and running the app and we make docker containers for nginx, mysql, mongodb and kafka. Also, we use Stripe for payments and jwt authentication.
